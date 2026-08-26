@@ -1,0 +1,20 @@
+﻿[
+  {
+    "type": "readers.las",
+    "filename": "D:/Projects/Drone/2026-05-01_Sunderland_UAV_Photogrammetry/02_WebODM/RUN_01_2D_MAPPING/05_PointCloud/RUN_01_2D_MAPPING_Fairleigh_Road-georeferenced_model.laz"
+  },
+  {
+    "type": "filters.expression",
+    "expression": "Classification == 2"
+  },
+  {
+    "type": "writers.gdal",
+    "filename": "D:/Projects/Drone/2026-05-01_Sunderland_UAV_Photogrammetry/03_QGIS/Derived/RUN_01/DTM_Refined/RUN_01_refined_dtm_ground_10cm_raw.tif",
+    "resolution": 0.10,
+    "output_type": "min",
+    "window_size": 3,
+    "data_type": "float",
+    "nodata": -9999,
+    "gdaldriver": "GTiff"
+  }
+]

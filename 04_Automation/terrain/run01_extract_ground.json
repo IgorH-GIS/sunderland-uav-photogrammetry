@@ -1,0 +1,14 @@
+﻿[
+  {
+    "type": "readers.las",
+    "filename": "D:/Projects/Drone/2026-05-01_Sunderland_UAV_Photogrammetry/02_WebODM/RUN_01_2D_MAPPING/05_PointCloud/RUN_01_2D_MAPPING_Fairleigh_Road-georeferenced_model.laz"
+  },
+  {
+    "type": "filters.expression",
+    "expression": "Classification == 2"
+  },
+  {
+    "type": "writers.las",
+    "filename": "D:/Projects/Drone/2026-05-01_Sunderland_UAV_Photogrammetry/03_QGIS/Derived/RUN_01/DTM_Refined/RUN_01_ground_class2.laz"
+  }
+]

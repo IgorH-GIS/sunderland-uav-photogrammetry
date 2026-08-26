@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+
+# Private / source data
+00_Admin/
+01_Input/
+02_WebODM/
+03_QGIS/
+05_QA/
+06_Maps/
+07_3D/
+08_Report/
+
+# Large final deliverables - kept locally
+09_Deliverables/03_Rasters/
+09_Deliverables/04_PointCloud/
+09_Deliverables/05_3D_Model/
+
+# Large geospatial / 3D files
+*.tif
+*.tiff
+*.las
+*.laz
+*.obj
+*.mtl
+*.glb
+*.zip
+
+# OS files
+Thumbs.db
+.DS_Store
